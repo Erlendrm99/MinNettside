@@ -4,33 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Min første nettside</title>
-    <style>
-        body {max-width: 700px;
-margin: 0 auto;
-padding: 20px;
-            background-color: whitesmoke;
-            color: black;
-            font-family: times New Roman, serif;
-            font-size: 18px;
-        }h1 {
-  color: black;
-}h2 {
-  color: black; ;
-}.kort {
-  background-color: rgb(240, 250, 240);
-  color: black;
-  padding: 16px;
-  margin-bottom: 16px;
-  border: 2px solid darkgreen;
-  border-radius: 8px;
-}#melding {
-  color: darkred;
-}button {
-  font-size: 18px;
-  padding: 10px;
-  margin-bottom: 10px;
-}
-    </style>
+  
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <h1>Nusas fremtid</h1>
@@ -66,16 +41,6 @@ padding: 20px;
 <button onclick="tilbakestill()">Start på nytt</button>
 <button onclick="visAntonioNusa()">Antonio Nusa</button>
 
-    <script>
-        function visTips() {document.getElementById("melding").style.color = "darkgreen";
-  document.getElementById("melding").textContent = "Nusa går til Man city i januar!";
-}function tilbakestill() {document.getElementById("melding").style.color = "darkred";
-  document.getElementById("melding").textContent =
-    "Trykk på knappen for et tips.";
-}function visAntonioNusa() {
-  document.getElementById("melding").textContent =
-    "https://no.wikipedia.org/wiki/Fil:Antonio_Nusa_Norway.jpg";
-}
-    </script>
+  <script src="script.js"></script>
 </body>
 </html>

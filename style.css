@@ -1,0 +1,25 @@
+        body {max-width: 700px;
+margin: 0 auto;
+padding: 20px;
+            background-color: whitesmoke;
+            color: black;
+            font-family: times New Roman, serif;
+            font-size: 18px;
+        }h1 {
+  color: black;
+}h2 {
+  color: black; ;
+}.kort {
+  background-color: rgb(240, 250, 240);
+  color: black;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 2px solid darkgreen;
+  border-radius: 8px;
+}#melding {
+  color: darkred;
+}button {
+  font-size: 18px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
